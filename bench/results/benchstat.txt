@@ -1,0 +1,209 @@
+goos: darwin
+goarch: arm64
+pkg: bench
+cpu: Apple M2 Pro
+                               │ results/off.txt │            results/on.txt            │
+                               │     sec/op      │    sec/op     vs base                │
+Malloc/scan=noscan/size=8-6         9.226n ±  1%   7.942n ±  1%  -13.91% (p=0.000 n=20)
+Malloc/scan=noscan/size=16-6       11.170n ±  1%   8.729n ±  3%  -21.85% (p=0.000 n=20)
+Malloc/scan=noscan/size=24-6       13.200n ±  2%   9.396n ±  2%  -28.82% (p=0.000 n=20)
+Malloc/scan=noscan/size=32-6       13.290n ±  2%   9.878n ±  3%  -25.67% (p=0.000 n=20)
+Malloc/scan=noscan/size=48-6        13.94n ±  3%   11.21n ±  4%  -19.62% (p=0.000 n=20)
+Malloc/scan=noscan/size=64-6        14.96n ±  5%   12.63n ±  5%  -15.55% (p=0.000 n=20)
+Malloc/scan=noscan/size=80-6        17.38n ±  9%   14.19n ±  7%  -18.33% (p=0.000 n=20)
+Malloc/scan=noscan/size=96-6        18.88n ±  6%   15.57n ±  7%  -17.53% (p=0.000 n=20)
+Malloc/scan=noscan/size=112-6       19.62n ±  5%   17.00n ±  6%  -13.33% (p=0.000 n=20)
+Malloc/scan=noscan/size=128-6       66.64n ± 13%   18.21n ±  5%  -72.68% (p=0.000 n=20)
+Malloc/scan=noscan/size=144-6       21.93n ±  9%   19.89n ±  7%   -9.33% (p=0.001 n=20)
+Malloc/scan=noscan/size=160-6       30.66n ±  9%   21.90n ±  6%  -28.57% (p=0.000 n=20)
+Malloc/scan=noscan/size=176-6       25.34n ±  5%   23.04n ± 10%   -9.08% (p=0.004 n=20)
+Malloc/scan=noscan/size=192-6       73.57n ±  9%   25.94n ±  7%  -64.74% (p=0.000 n=20)
+Malloc/scan=noscan/size=208-6       30.90n ±  8%   27.56n ±  9%  -10.82% (p=0.004 n=20)
+Malloc/scan=noscan/size=224-6       45.30n ±  9%   29.52n ± 16%  -34.83% (p=0.000 n=20)
+Malloc/scan=noscan/size=240-6       48.01n ±  5%   30.35n ± 15%  -36.78% (p=0.000 n=20)
+Malloc/scan=noscan/size=256-6       81.58n ± 12%   32.13n ±  9%  -60.61% (p=0.000 n=20)
+Malloc/scan=noscan/size=288-6       57.24n ±  4%   37.15n ± 13%  -35.09% (p=0.000 n=20)
+Malloc/scan=noscan/size=320-6       87.93n ±  6%   39.23n ±  5%  -55.38% (p=0.000 n=20)
+Malloc/scan=noscan/size=352-6       67.94n ±  3%   42.54n ±  6%  -37.38% (p=0.000 n=20)
+Malloc/scan=noscan/size=384-6       96.27n ±  5%   45.85n ± 10%  -52.37% (p=0.000 n=20)
+Malloc/scan=noscan/size=416-6       80.20n ±  3%   51.41n ± 10%  -35.90% (p=0.000 n=20)
+Malloc/scan=noscan/size=448-6      101.85n ±  6%   55.49n ±  6%  -45.52% (p=0.000 n=20)
+Malloc/scan=noscan/size=480-6       94.03n ±  8%   57.30n ±  8%  -39.06% (p=0.000 n=20)
+Malloc/scan=noscan/size=512-6      104.95n ±  4%   60.68n ±  6%  -42.18% (p=0.000 n=20)
+Malloc/scan=noscan/size=576-6       114.6n ±  2%   117.0n ±  3%        ~ (p=0.240 n=20)
+Malloc/scan=noscan/size=640-6       124.0n ±  6%   122.8n ±  5%        ~ (p=0.973 n=20)
+Malloc/scan=noscan/size=704-6       131.5n ±  4%   131.2n ±  6%        ~ (p=0.846 n=20)
+Malloc/scan=noscan/size=768-6       135.5n ±  5%   142.0n ±  5%        ~ (p=0.122 n=20)
+Malloc/scan=noscan/size=896-6       145.2n ±  5%   151.8n ±  8%        ~ (p=0.053 n=20)
+Malloc/scan=noscan/size=1024-6      154.6n ±  6%   163.3n ±  4%        ~ (p=0.062 n=20)
+Malloc/scan=scan/size=8-6          10.950n ±  2%   8.364n ±  3%  -23.62% (p=0.000 n=20)
+Malloc/scan=scan/size=16-6          13.87n ±  2%   10.30n ±  3%  -25.70% (p=0.000 n=20)
+Malloc/scan=scan/size=24-6          16.12n ±  2%   11.14n ±  4%  -30.87% (p=0.000 n=20)
+Malloc/scan=scan/size=32-6          16.20n ±  3%   10.72n ±  3%  -33.85% (p=0.000 n=20)
+Malloc/scan=scan/size=48-6          17.12n ±  5%   12.75n ±  2%  -25.55% (p=0.000 n=20)
+Malloc/scan=scan/size=64-6          17.93n ±  3%   13.19n ±  3%  -26.46% (p=0.000 n=20)
+Malloc/scan=scan/size=80-6          20.64n ±  3%   16.26n ±  5%  -21.25% (p=0.000 n=20)
+Malloc/scan=scan/size=96-6          21.67n ±  7%   17.21n ±  5%  -20.56% (p=0.000 n=20)
+Malloc/scan=scan/size=112-6         23.81n ±  5%   19.77n ±  7%  -16.99% (p=0.000 n=20)
+Malloc/scan=scan/size=128-6         66.47n ± 11%   18.93n ±  7%  -71.52% (p=0.000 n=20)
+Malloc/scan=scan/size=144-6         26.94n ±  6%   22.38n ±  5%  -16.93% (p=0.000 n=20)
+Malloc/scan=scan/size=160-6         39.73n ± 15%   23.67n ± 13%  -40.42% (p=0.000 n=20)
+Malloc/scan=scan/size=176-6         29.07n ±  5%   25.27n ± 16%  -13.07% (p=0.016 n=20)
+Malloc/scan=scan/size=192-6         77.25n ± 13%   28.13n ± 15%  -63.58% (p=0.000 n=20)
+Malloc/scan=scan/size=208-6         33.91n ± 10%   30.11n ± 14%  -11.20% (p=0.006 n=20)
+Malloc/scan=scan/size=224-6         60.08n ± 10%   31.87n ±  8%  -46.95% (p=0.000 n=20)
+Malloc/scan=scan/size=240-6         57.85n ± 14%   32.97n ± 11%  -43.02% (p=0.000 n=20)
+Malloc/scan=scan/size=256-6         82.17n ±  6%   33.84n ± 10%  -58.81% (p=0.000 n=20)
+Malloc/scan=scan/size=288-6         69.61n ±  5%   37.47n ±  6%  -46.18% (p=0.000 n=20)
+Malloc/scan=scan/size=320-6         90.02n ±  4%   41.64n ±  4%  -53.74% (p=0.000 n=20)
+Malloc/scan=scan/size=352-6         80.35n ±  7%   45.82n ±  5%  -42.97% (p=0.000 n=20)
+Malloc/scan=scan/size=384-6         94.87n ±  3%   46.45n ±  7%  -51.04% (p=0.000 n=20)
+Malloc/scan=scan/size=416-6         91.38n ±  6%   51.77n ±  7%  -43.35% (p=0.000 n=20)
+Malloc/scan=scan/size=448-6        102.90n ±  5%   55.59n ±  6%  -45.98% (p=0.000 n=20)
+Malloc/scan=scan/size=480-6        100.11n ± 13%   58.77n ±  8%  -41.30% (p=0.000 n=20)
+Malloc/scan=scan/size=512-6        110.00n ±  8%   62.32n ± 13%  -43.34% (p=0.000 n=20)
+Malloc/scan=scan/size=576-6         127.0n ±  8%   130.6n ±  7%        ~ (p=0.569 n=20)
+Malloc/scan=scan/size=640-6         140.9n ±  9%   145.0n ± 13%        ~ (p=0.534 n=20)
+Malloc/scan=scan/size=704-6         135.8n ±  6%   142.2n ±  8%        ~ (p=0.116 n=20)
+Malloc/scan=scan/size=768-6         145.6n ±  6%   147.2n ±  5%        ~ (p=0.410 n=20)
+Malloc/scan=scan/size=896-6         156.1n ±  5%   163.3n ±  4%        ~ (p=0.159 n=20)
+Malloc/scan=scan/size=1024-6        177.9n ±  6%   175.7n ±  5%        ~ (p=0.989 n=20)
+geomean                             49.07n         33.79n        -31.14%
+
+                               │ results/off.txt │            results/on.txt             │
+                               │      B/op       │     B/op      vs base                 │
+Malloc/scan=noscan/size=8-6           8.000 ± 0%     8.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=16-6          16.00 ± 0%     16.00 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=24-6          24.00 ± 0%     24.00 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=32-6          32.00 ± 0%     32.00 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=48-6          48.00 ± 0%     48.00 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=64-6          64.00 ± 0%     64.00 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=80-6          80.00 ± 0%     80.00 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=96-6          96.00 ± 0%     96.00 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=112-6         112.0 ± 0%     112.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=128-6         128.0 ± 0%     128.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=144-6         144.0 ± 0%     144.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=160-6         160.0 ± 0%     160.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=176-6         176.0 ± 0%     176.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=192-6         192.0 ± 0%     192.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=208-6         208.0 ± 0%     208.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=224-6         224.0 ± 0%     224.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=240-6         240.0 ± 0%     240.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=256-6         256.0 ± 0%     256.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=288-6         288.0 ± 0%     288.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=320-6         320.0 ± 0%     320.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=352-6         352.0 ± 0%     352.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=384-6         384.0 ± 0%     384.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=416-6         416.0 ± 0%     416.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=448-6         448.0 ± 0%     448.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=480-6         480.0 ± 0%     480.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=512-6         512.0 ± 0%     512.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=576-6         576.0 ± 0%     576.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=640-6         640.0 ± 0%     640.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=704-6         704.0 ± 0%     704.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=768-6         768.0 ± 0%     768.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=896-6         896.0 ± 0%     896.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=1024-6      1.000Ki ± 0%   1.000Ki ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=8-6             8.000 ± 0%     8.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=16-6            16.00 ± 0%     16.00 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=24-6            24.00 ± 0%     24.00 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=32-6            32.00 ± 0%     32.00 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=48-6            48.00 ± 0%     48.00 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=64-6            64.00 ± 0%     64.00 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=80-6            80.00 ± 0%     80.00 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=96-6            96.00 ± 0%     96.00 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=112-6           112.0 ± 0%     112.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=128-6           128.0 ± 0%     128.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=144-6           144.0 ± 0%     144.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=160-6           160.0 ± 0%     160.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=176-6           176.0 ± 0%     176.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=192-6           192.0 ± 0%     192.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=208-6           208.0 ± 0%     208.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=224-6           224.0 ± 0%     224.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=240-6           240.0 ± 0%     240.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=256-6           256.0 ± 0%     256.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=288-6           288.0 ± 0%     288.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=320-6           320.0 ± 0%     320.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=352-6           352.0 ± 0%     352.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=384-6           384.0 ± 0%     384.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=416-6           416.0 ± 0%     416.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=448-6           448.0 ± 0%     448.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=480-6           480.0 ± 0%     480.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=512-6           512.0 ± 0%     512.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=576-6           640.0 ± 0%     640.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=640-6           704.0 ± 0%     704.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=704-6           768.0 ± 0%     768.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=768-6           896.0 ± 0%     896.0 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=896-6         1.000Ki ± 0%   1.000Ki ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=1024-6        1.125Ki ± 0%   1.125Ki ± 0%       ~ (p=1.000 n=20) ¹
+geomean                               191.6          191.6       +0.00%
+¹ all samples are equal
+
+                               │ results/off.txt │           results/on.txt            │
+                               │    allocs/op    │ allocs/op   vs base                 │
+Malloc/scan=noscan/size=8-6           1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=16-6          1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=24-6          1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=32-6          1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=48-6          1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=64-6          1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=80-6          1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=96-6          1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=112-6         1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=128-6         1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=144-6         1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=160-6         1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=176-6         1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=192-6         1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=208-6         1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=224-6         1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=240-6         1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=256-6         1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=288-6         1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=320-6         1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=352-6         1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=384-6         1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=416-6         1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=448-6         1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=480-6         1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=512-6         1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=576-6         1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=640-6         1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=704-6         1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=768-6         1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=896-6         1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=noscan/size=1024-6        1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=8-6             1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=16-6            1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=24-6            1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=32-6            1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=48-6            1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=64-6            1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=80-6            1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=96-6            1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=112-6           1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=128-6           1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=144-6           1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=160-6           1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=176-6           1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=192-6           1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=208-6           1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=224-6           1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=240-6           1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=256-6           1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=288-6           1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=320-6           1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=352-6           1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=384-6           1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=416-6           1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=448-6           1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=480-6           1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=512-6           1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=576-6           1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=640-6           1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=704-6           1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=768-6           1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=896-6           1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+Malloc/scan=scan/size=1024-6          1.000 ± 0%   1.000 ± 0%       ~ (p=1.000 n=20) ¹
+geomean                               1.000        1.000       +0.00%
+¹ all samples are equal

@@ -5,14 +5,19 @@
 *.so
 *.dylib
 
-# `go build main.go` の出力（このリポジトリでは main が生成される）
-/main
+# `go build main.go` の出力
+# （ソースが main.go なので、実行ファイル名は main になる。check/ 配下にも生成される）
+main
 
 # Test binary, built with `go test -c`
 *.test
 
 # Output of the go coverage tool
 *.out
+
+# ベンチマークのプロファイル出力
+*.prof
+*.pprof
 
 # Go workspace file
 go.work
